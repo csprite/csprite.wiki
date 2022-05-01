@@ -1,8 +1,3 @@
-Before doing anything first let's install csprite, you can skip to [Next page]() if already installed.
-
-## Prebuilt Binary
-Latest pre-built binary of CSprite for Linux & Windows can be found [Here](https://github.com/DEVLOPRR/CSprite/releases)
-
 ## Building From Source
 
 ### Windows
