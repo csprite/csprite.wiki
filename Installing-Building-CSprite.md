@@ -1,9 +1,9 @@
 Before doing anything first let's install csprite, you can skip to [Next page]() if already installed.
 
-## Prebuilt Binary:
+## Prebuilt Binary
 Latest pre-built binary of CSprite for Linux & Windows can be found [Here](https://github.com/DEVLOPRR/CSprite/releases)
 
-## Building From Source:
+## Building From Source
 
 ### Windows
 1. Install Clang, Git, MinGW Make or Make For Windows
