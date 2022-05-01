@@ -1,5 +1,3 @@
-## Building From Source
-
 ### Windows
 1. Install Clang, Git, MinGW Make or Make For Windows
     - [Clang](https://github.com/llvm/llvm-project/releases) ( `LLVM-x.x.x-win64.exe` or `LLVM-x.x.x-win32.exe` )
