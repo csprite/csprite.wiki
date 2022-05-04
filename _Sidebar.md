@@ -7,3 +7,4 @@
 ### [New Canvas & Opening A File](https://github.com/DEVLOPRR/CSprite/wiki/CSprite---New-Canvas-&-Opening-A-File)
 ### [Brush & Eraser Tool](https://github.com/DEVLOPRR/CSprite/wiki/Brush-&-Eraser-Tool)
 ### [Fill Tool](https://github.com/DEVLOPRR/CSprite/wiki/Fill-Tool)
+### [Colors & Color Palettes](https://github.com/DEVLOPRR/CSprite/wiki/Colors-&-Color-Palettes)
