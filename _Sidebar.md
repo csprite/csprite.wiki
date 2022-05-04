@@ -5,3 +5,4 @@
   2. #### [Building From Source](https://github.com/DEVLOPRR/CSprite/wiki/Building-From-Source)
 
 ### [New Canvas & Opening A File](https://github.com/DEVLOPRR/CSprite/wiki/CSprite---New-Canvas-&-Opening-A-File)
+### [Brush & Eraser Tool](https://github.com/DEVLOPRR/CSprite/wiki/Brush-&-Eraser-Tool)
