@@ -1,10 +1,5 @@
-#### Brush Tool
-- >The Brush Tool is used to paint on a picture or photograph (Pixel art in this case) with the selected color.
-- You can select Brush Tool by pressing the <kbd>B</kbd> Key
+a basic necessity in a pixel art tool is Brush and Eraser Tool, CSprite Provides Some Variants Of It, A Square, Circle Brush & Eraser.
 
-#### Eraser Tool
-- >The Eraser Tool is used to delete/remove the pixels from your Pixel Art
-- You can select Eraser Tool by pressing <kbd>E</kbd> Key
+You can Select The The Brush Tool by pressing the <kbd>B</kbd> Key on your keyboard, Whereas for Eraser you can press <kbd>B</kbd> Key.
 
-#### Square/Circle in Brush & Eraser Tool
-- The default brush/eraser shape is square and you can change that by holding <kbd>Shift</kbd> And then pressing the key for the tool you want to select.
+If you hold down the <kbd>Shift</kbd> key and then press the <kbd>B</kbd> Or <kbd>E</kbd> Key, you can select the Circle Version of Brush/Eraser.
