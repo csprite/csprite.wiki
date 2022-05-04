@@ -5,10 +5,6 @@ You can instantly start away by drawing Or
 - You can create a new Canvas by clicking on the `File` Button in The Menu bar and then `New` Button.
 - You can open a already existing pixel art by clicking on the `File` Button in the Menu bar and then `Open` Button
 
-#### Brush Tool
-- >The Brush Tool is used to paint on a picture or photograph (Pixel art in this case) with the selected color.
-- You can select Brush Tool by pressing the <kbd>B</kbd> Key
-
 #### Eraser Tool
 - >The Eraser Tool is used to delete/remove the pixels from your Pixel Art
 - You can select Eraser Tool by pressing <kbd>E</kbd> Key
