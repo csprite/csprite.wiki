@@ -2,4 +2,4 @@ a basic necessity in a pixel art tool is Brush and Eraser Tool, CSprite Provides
 
 You can Select The The Brush Tool by pressing the <kbd>B</kbd> Key on your keyboard, Whereas for Eraser you can press <kbd>B</kbd> Key.
 
-If you hold down the <kbd>Shift</kbd> key and then press the <kbd>B</kbd> Or <kbd>E</kbd> Key, you can select the Circle Version of Brush/Eraser.
+If you hold down the <kbd>Shift</kbd> key and then press the <kbd>B</kbd> Or <kbd>E</kbd> Key, you can select the Square Version of Brush/Eraser.
