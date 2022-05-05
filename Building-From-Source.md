@@ -20,3 +20,13 @@
 2. Install Required Tools: `make` `clang`
 3. Get The Source Code: `git clone https://github.com/DEVLOPRR/CSprite`
 4. Build The Source: `make release -j4` (Replace the `4` in `-j4` with the number of CPU Cores you have)
+
+---
+
+you can skip this part as it's Not necessary until you want to use a custom font in UI.
+
+So to keep the program simple i am using [Binary To Compressed C](https://github.com/ocornut/imgui/blob/master/misc/fonts/binary_to_compressed_c.cpp) to convert my fonts for the UI to a header file containing all the data, this results in no extra folder/file to be required to run the program.
+
+On Linux you have to compile and generate the header file yourself or you can use the `generateFont.sh` to convert the font to the header file, on windows you can the [pre-compiled binaries](https://www.dearimgui.org/binaries/?C=M;O=D) for the tool and then generate your font to a header file.
+
+Be sure to update the Code With your Symbol name you chose.
