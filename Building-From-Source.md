@@ -29,4 +29,4 @@ So to keep the program simple i am using [Binary To Compressed C](https://github
 
 On Linux you have to compile and generate the header file yourself or you can use the `generateFont.sh` to convert the font to the header file, on windows you can the [pre-compiled binaries](https://www.dearimgui.org/binaries/?C=M;O=D) for the tool and then generate your font to a header file.
 
-Be sure to update the Code With your Symbol name you chose.
+but if you aren't changing any fonts and stuff you don't need to mess with this as i already generate the font to a header and update that in the repository ([include/FontMontserrat_Bold.h](https://github.com/DEVLOPRR/CSprite/blob/master/include/FontMontserrat_Bold.h)).
