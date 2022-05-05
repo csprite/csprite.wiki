@@ -9,3 +9,4 @@
 ### [Fill Tool](https://github.com/DEVLOPRR/CSprite/wiki/Fill-Tool)
 ### [Colors & Color Palettes](https://github.com/DEVLOPRR/CSprite/wiki/Colors-&-Color-Palettes)
 ### [Saving/Exporting Your Beautiful Art](https://github.com/DEVLOPRR/CSprite/wiki/Saving-Exporting-Your-Beautiful-Art)
+### [Contributing](https://github.com/DEVLOPRR/CSprite/wiki/Contributing-To-CSprite)
