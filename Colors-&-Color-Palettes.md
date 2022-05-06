@@ -4,3 +4,5 @@
 - You can press <kbd>Shift</kbd> To Select The Next 8 Colors in the palette.
 
 <img height=300 src="https://user-images.githubusercontent.com/75035219/166638998-6882060a-4e9a-4cb3-8d15-b3594fbaec06.png"></img>
+
+- You can select a color by clicking on it in the color palette.
