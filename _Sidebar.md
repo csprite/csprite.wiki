@@ -1,4 +1,5 @@
 ### [Home](https://github.com/DEVLOPRR/CSprite/wiki)
+### [About](https://github.com/DEVLOPRR/CSprite/wiki/About-CSprite)
 ### [Changelog](https://github.com/DEVLOPRR/CSprite/blob/master/CHANGELOG.md)
 ### Installation
   1. #### [Download Pre-Built Binaries](https://github.com/DEVLOPRR/CSprite/releases)
