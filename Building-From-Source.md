@@ -8,7 +8,7 @@
 3. Build The Source: `make -j4`
     - Replace the `make` command with `mingw32-make` if you have it installed.
     - Replace `4` in `-j4` with the number of CPU cores you have to decreease the compile time.
-    - Add `release` in the command to make a release build (i.e. 'optimized') (Example: `make release -j4`
+    - Add `release` in the command to make a release build (i.e. 'optimized') (Example: `make release -j4`)
 
 ### Linux
 
