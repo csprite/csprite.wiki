@@ -22,6 +22,12 @@
 4. Build The Source: `make release -j4` (Replace the `4` in `-j4` with the number of CPU Cores you have)
 
 ---
+### Customizing
+- Use `opts="SHOW_FRAME_TIME"`, now the build will log frame time every 1 second in console.
+- Use `opts="SHOW_HISTORY_LOGS"`, now the build will log information related to Undoing and Redoing.
+- You can use These 2 options in one like this: `opts="SHOW_FRAME_TIME SHOW_HISTORY_LOGS"`
+
+---
 
 you can skip this part as it's Not necessary until you want to use a custom font in UI.
 
