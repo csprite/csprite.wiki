@@ -7,7 +7,7 @@ pacman -S scons make git mingw-w64-x86_64-clang mingw-w64-x86_64-SDL2 mingw-w64-
 **Note**: If you want to build for x32 bit system replace the `x86_64` from above packages with `i686`
 
 3. Get The Source Code: `git clone https://github.com/pegvin/csprite --recursive`
-4. Generate Required Assets: `make generate`
+4. Generate Required Assets: `make gen-assets`
 
 **Note**: in my case i had `pillow` & `numpy` installed from above command but python did not found them, in that case i had to manually run each script with `python3w` command like this:
 ```bash
@@ -16,7 +16,8 @@ python3w.exe tools/create_assets.py
 python3w.exe tools/create_rc.py
 ```
 
-5. Build The Source for Debug: `make` or For Release: `make release`
+5. Generate RC For Windows: `make gen-rc`
+6. Build The Source for Debug: `make` or For Release: `make release`
 
 ### Linux
 
@@ -38,13 +39,12 @@ sudo make install
     - Debian: `apt install gcc g++ make scons python3 python3-pip && python3 -m pip install --upgrade Pillow && python3 -m pip install --upgrade numpy`
 
 3. Get The Source Code: `git clone https://github.com/pegvin/csprite --recursive`
-4. Generate Required Assets: `make generate`
+4. Generate Required Assets: `make gen-assets`
 5. Build The Source for Debug: `make` or For Release: `make release`
 
 ### MacOS
 
 1. Install Deps With HomeBrew: `brew install scons sdl2 pillow numpy`
 2. Get The Source Code: `git clone https://github.com/pegvin/csprite --recursive`
-3. Generate Required Assets: `make generate`
+3. Generate Required Assets: `make gen-assets`
 4. Build The Source for Debug: `make` or For Release: `make release`
-
