@@ -13,7 +13,6 @@ pacman -S scons make git mingw-w64-x86_64-clang mingw-w64-x86_64-SDL2 mingw-w64-
 ```bash
 python3w.exe tools/create_icons.py
 python3w.exe tools/create_assets.py
-python3w.exe tools/create_rc.py
 ```
 
 5. Generate RC For Windows: `make gen-rc`
