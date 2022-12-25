@@ -1,4 +1,4 @@
-all the contributors are welcome, before reading you might want to see [How to build CSprite from source](https://github.com/DEVLOPRR/CSprite/wiki/Building-From-Source).
+all the contributors are welcome, after reading you might want to see [How to build CSprite from source](https://csprite.github.io/wiki/latest-git/building-from-source.html).
 
 Once that's ready you can start contributing.
 
